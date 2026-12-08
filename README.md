@@ -7,7 +7,7 @@ I build the cloud platforms and data pipelines enterprise teams depend on, and t
 - **Apps & AI:** Databricks Apps, FastAPI, Python, RAG and vector search
 
 **Available now:** remote U.S., full-time or contract, W-2 or C2C.
-[chadsellers-ai.pages.dev](https://chadsellers-ai.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/chadsellers/) · chad@chadsellers.ai
+[chadsellers.ai](https://chadsellers.ai/) · [LinkedIn](https://www.linkedin.com/in/chadsellers/) · chad@chadsellers.ai
 
 | Repository | What it shows |
 |---|---|
