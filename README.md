@@ -1,6 +1,6 @@
 ### Chad Sellers — Platform & Data Engineering · Azure + Databricks
 
-I build the cloud platforms and data pipelines enterprise teams depend on, and the applications and AI that run on top. 17 years across General Motors, Wells Fargo Advisors and enterprise consulting. M.S. in Artificial Intelligence & Machine Learning.
+I build the cloud platforms and data pipelines enterprise teams depend on, and the applications and AI that run on top. 17 years of experience, including General Motors, Wells Fargo Advisors and enterprise consulting. M.S. in Artificial Intelligence & Machine Learning.
 
 - **Platform:** Azure, Terraform, Databricks Asset Bundles, Unity Catalog, GitHub Actions and Azure DevOps CI/CD
 - **Data:** Databricks, Delta Live Tables, PySpark, bronze/silver/gold lakehouse pipelines
